@@ -9,7 +9,9 @@ In this tutorial, we’ll go through what you need to get started with Spring AI
 
 ## Prerequisites
 Before starting this tutorial, you'll need to have the following:
-- A MongoDB Atlas account and an M10+ cluster running MongoDB version 6.0.11, 7.0.2, or later.
+- A MongoDB Atlas account and a cluster running MongoDB version 6.0.11, 7.0.2, or later.
+     * Register for a free [MongoDB Atlas account](https://www.mongodb.com/products/platform/atlas-database): A cloud-based MongoDB account for creating your database and managing data.
+     * Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
 - An OpenAI API Key with a paid OpenAI account and available credits.
 - Java 21 and an IDE such as IntelliJ IDEA or Eclipse.
 - Maven 3.9.6+ configured for your project.
